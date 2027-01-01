@@ -26,6 +26,15 @@
 
 ## 运行
 
+### 直接安装运行
+
+| 系统 | 说明 |
+| :--- | :--- |
+| Windows | `homeworkgrader_X.X.X_setup.exe`|
+| Debian-Linux | `homeworkgrader_X.X.X_setup.deb`|
+
+### 脚本运行
+
 | 项 | 说明 |
 | :--- | :--- |
 | 依赖 | Python 3.8 及以上、PyQt5 5.15 及以上（`pip install -r requirements.txt`） |
