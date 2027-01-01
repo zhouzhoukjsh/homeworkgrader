@@ -28,9 +28,8 @@
 
 | 项 | 说明 |
 | :--- | :--- |
-| 安装包 | `homeworkgrader-1.0.0.apk` |
+| 安装包 | `homeworkgrader_X.X.X_setup.apk` |
 | 包名 | `com.zhousys.homeworkgrader` |
-| 版本 | 1.0.0（versionCode 1） |
 | 系统 | Android 7.0（API 24）及以上，targetSdk 36 |
 
 ## 源码编译
