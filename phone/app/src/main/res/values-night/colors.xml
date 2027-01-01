@@ -1,0 +1,24 @@
+<!-- ZhouSys提醒您，本程序由AI生成 -->
+<resources>
+    <color name="primary">#16A05A</color>
+    <color name="primary_dark">#4FD18B</color>
+    <color name="primary_light">#123024</color>
+    <color name="blue">#6EA8FF</color>
+    <color name="blue_light">#13233F</color>
+    <color name="orange">#F5A623</color>
+    <color name="orange_light">#33260F</color>
+    <color name="orange_dark">#F5C16C</color>
+    <color name="orange_text">#F0B45C</color>
+    <color name="danger">#FF6B64</color>
+    <color name="danger_light">#3A1B1B</color>
+    <color name="ink">#E8EDF5</color>
+    <color name="muted">#93A0B4</color>
+    <color name="line">#252A32</color>
+    <color name="page">#000000</color>
+    <color name="card">#121418</color>
+    <color name="white">#FFFFFF</color>
+    <color name="ok_text">#4FD18B</color>
+    <color name="canvas_empty_bg">#0A0C0F</color>
+    <color name="canvas_empty_stroke">#2E3540</color>
+    <color name="image_ph">#12151A</color>
+</resources>
